@@ -190,3 +190,6 @@ details p { margin: 5px 0 17px; }
   .media-types { display: none; } details { break-inside: avoid; }
   details>* { display: block!important; }
 }
+
+/* Keep the approved navy hero readable over the ivory-page caption rule. */
+.product-hero .feature-note {color:#f3f6fb; font-size:1rem;}

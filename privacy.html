@@ -1,15 +1,23 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Card Catalog app privacy — Martin Creative Studios</title><meta name="description" content="The Card Catalog app privacy policy, including storage and optional metadata and cover lookups.">
+<title>Card Catalog app privacy — Martin Creative Studios</title><meta name="description" content="Read the current Card Catalog privacy policy and preview how the upcoming version handles your library, photos, iCloud sync and optional AI tools.">
 <link rel="canonical" href="https://martincreativestudios.com/card-catalog/privacy.html"><meta name="theme-color" content="#1f305c">
-<link rel="stylesheet" href="style.css?v=8023e0dbd190">
+<link rel="stylesheet" href="style.css?v=b86e5f5aa173">
 <link rel="icon" href="assets/card-catalog.png" type="image/png"></head>
 <body><a class="skip" href="#main">Skip to content</a>
 
 <header class="product-bar"><div class="wrap product-bar-inner">
 <a class="product-brand" href="card-catalog/index.html">Card Catalog</a>
-<nav aria-label="Card Catalog navigation"><a href="card-catalog/index.html#features">Features</a><a href="card-catalog/index.html#pricing">Pricing</a><a href="card-catalog/support.html">Support</a></nav></div></header><main id="main"><div class="wrap page-title"><p class="eyebrow">Card Catalog</p><h1>Privacy policy</h1><p>Your collection belongs to you.</p></div><div class="wrap reading"><div class="callout"><h2>Website hosting</h2><p>This website is hosted on GitHub Pages. GitHub logs visitors’ IP addresses for security purposes; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. We do not add advertising or analytics scripts to this website. The app privacy policy below also explains how we handle support emails.</p></div>
+<nav aria-label="Card Catalog navigation"><a href="card-catalog/index.html#features">Features</a><a href="card-catalog/index.html#pricing">Pricing</a><a href="card-catalog/support.html">Support</a></nav></div></header><main id="main"><div class="wrap page-title">
+  <p class="eyebrow">Card Catalog</p>
+  <h1>Privacy policy</h1>
+  <p>How Card Catalog handles your library, lookups, and support requests.</p>
+</div>
+<div class="wrap reading">
+  <details id="september-policy">
+    <summary>Current privacy policy · September 30, 2026</summary>
+    <div><div class="callout"><h2>Website hosting</h2><p>This website is hosted on GitHub Pages. GitHub logs visitors’ IP addresses for security purposes; see the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. We do not add advertising or analytics scripts to this website. The app privacy policy below also explains how we handle support emails.</p></div>
 
   <p class="updated">Last updated: September 30, 2026</p>
 
@@ -66,6 +74,77 @@
 
   <h2>Contact</h2>
   <p>If you have questions about this Privacy Policy, please contact us at <a href="mailto:support@martinorganization.com">support@martinorganization.com</a>.</p>
-</div></main>
+</div>
+  </details>
+
+  <h2 id="privacy-preview">Privacy preview for Card Catalog 1.0</h2>
+  <p class="updated">December 23, 2026 · Upcoming release</p>
+  <p>This preview describes the upcoming version of Card Catalog. You can read the current policy above.</p>
+
+  <p>Card Catalog is a personal catalog for books, music, movies, and comics. Martin Capital, Inc. plans to publish the app under the Martin Creative Studios name.</p>
+
+  <h2>Your library and iCloud</h2>
+  <p>Card Catalog stores your items, notes, ratings, lending records, attached covers, item photos, captions and copy labels on your device. When iCloud sync is available for the app, Apple synchronizes these records through your private iCloud database. Card Catalog requires no separate account and uses no studio-operated library or sync server. The studio has no access to the contents of your private iCloud catalog through the app. Apple handles iCloud data under its <a href="https://www.apple.com/legal/privacy/">privacy policy</a>.</p>
+
+  <h2>Barcodes, pictures and printed evidence</h2>
+  <p>On iPhone and iPad, Card Catalog uses the camera to read supported barcodes. Recognition runs on your device. The app neither stores nor transmits camera frames from a scan. The recognized identifier can be used for a lookup. You can type the identifier or enter the item yourself instead.</p>
+  <p>You can attach an image you select or paste. If you ask the app to fetch a cover from a URL, your device contacts that image host directly and sends the URL and ordinary connection information to that host. Once attached, an image follows the same storage, sync, and backup rules as the rest of the item.</p>
+
+  <p>You can choose a picture of a shelf, receipt, label, title page or inscription. The app uses Apple Vision on your device to read text. Check the picture for private details and verify the reading. Selecting a photo for comparison is different from saving it to a record. Saved item photos can appear on other devices through private iCloud and in a Card Catalog JSON backup. The optional connector excludes these photos, even when you allow cover previews.</p>
+  <p>If you use recognized text to request a lookup, the lookup can send search terms to the relevant providers. A saved field can later appear in a backup, export or permitted AI copy.</p>
+
+  <h2>Catalog lookups and artwork</h2>
+  <p>When you search, scan, select a result, or refresh an item, the app may contact several relevant services directly from your device to find and fill in details about that item. It can send the title, a creator’s name, an ISBN, a barcode number, or a source’s record identifier. The request leaves out your notes, ratings, lending history, full library, Apple Account, and payment details.</p>
+  <ul>
+    <li><strong>Books and ISBN-based graphic novels.</strong> Sources can include the Library of Congress, Bibliothèque nationale de France (BnF), German National Library (DNB), KB National Library of the Netherlands, National Library of Poland, National Diet Library of Japan, National Library of Spain, Sudoc (ABES), Penn Libraries, Crossref, and Wikidata. An exact ISBN can also be sent to the <a href="https://api.bnf.fr/fr/api-service-couvertures-du-catalogue-general">BnF cover service</a> to request an available cover.</li>
+    <li><strong>Music.</strong> A barcode, artist, album, or selected release identifier can be sent to <a href="https://metabrainz.org/privacy">MusicBrainz</a>. An exact release identifier can also be sent to <a href="https://coverartarchive.org/">Cover Art Archive</a> for an available front cover. Cover Art Archive images are delivered through the Internet Archive.</li>
+    <li><strong>Movies.</strong> A barcode can be sent to BnF or DNB for physical-edition details. Title, person, or record identifiers, including an IMDb identifier, can be sent to <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">Wikidata</a>. Applicable searches can also use Penn Libraries. An exact BnF physical-edition record identifier can be sent to the BnF cover service for an available cover.</li>
+    <li><strong>Single-issue comics.</strong> Enter issue details manually. Previously saved items can retain their existing covers and source credits.</li>
+  </ul>
+  <p>For a book ISBN lookup or an Amazon product link you supply, the app can send an ISBN or product identifier directly from your device to Amazon to retrieve bibliographic facts and the publisher’s list price when shown. When cover fetching is enabled, the app can also request the matching edition’s cover directly from Amazon’s image host. <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Amazon’s privacy notice</a> describes its handling of requests.</p>
+  <p>If a print edition’s list price is missing and the lookup identifies Skyhorse or one of its supported imprints as the publisher, your device can send the ISBN directly to Skyhorse Publishing to check that edition’s list price.</p>
+  <p>Providers can receive and log the lookup terms or record identifiers, your IP address, the time, and ordinary request information such as the user-agent. Their own policies govern how they handle this information. Card Catalog has no advertising, analytics, tracking, or third-party crash-reporting SDKs.</p>
+  <p>Use manual entry to skip a lookup, or turn off <strong>Fetch cover images</strong> in Card Catalog Settings to skip automatic artwork downloads. When the app saves a BnF cover, its source and retrieval date accompany the artwork in the catalog and in supported outputs that show the cover.</p>
+
+  <h2>On-device AI and local collection tools</h2>
+  <p>Ask Card Catalog and Smart Find translate supported requests using Apple’s on-device language model when available. You review proposed rules or exact-record action previews before saving. Vision recognizes shelf or receipt text locally. You correct candidates and confirm an edition before adding a record. These features do not upload the catalog, photo or recognized text to an external AI service.</p>
+  <p>Concept Search Across Notes requires a separate local opt-in. Installed Apple language models rank saved-note fragments by similarity and show exact passages and record links. Note text and search vectors stay in memory, clear when you leave or disable the feature, and are not saved as an index or uploaded. Availability depends on the installed language model. Local note indexing does not permit connector note sharing.</p>
+  <p>Research Desk stores projects, annotations, reading progress and references to selected records in the companion workspace on this device. Catalog backups, catalog sync, companion transfer and AI copies exclude these projects. A bibliography you choose to copy or share can include your annotations. A separate companion transfer file can contain goals, queue progress, wishlist details and care decisions. Protect that file as personal data.</p>
+  <p>Bookstore Mode compares your input with saved holdings and wishlist details. Find by Clues and Collection Map work from saved details. Inventory checkmarks are temporary. Saving a move updates the catalog location. Existing sync and selected sharing settings continue to apply to saved fields.</p>
+  <p>On updated devices, your wishlist, including saved prices and sources, Discovery Queue progress, goals and Collection Care decisions sync automatically through the same private iCloud database as your library when iCloud is available. The app keeps older entries with private source links or URL fragments on their original device. Your interests, note indexing preference, sharing profiles, folder access and permissions stay on that device. Catalog export files omit your plans. Use Companion Backup to save a separate copy of eligible plans. Queue completion does not change a catalog reading flag. Loan drafts and calendar files require a deliberate share or import. Preparing them sends no borrower message and schedules no event. Foreground iOS App Intents require authentication and do not donate private record titles or answers as a background search index.</p>
+
+  <p>When an Apple Intelligence feature is available, it can work on the question, relevant passages or other information shown for that step on your device. For example, grouping claims in a research file can use the text and numbers of the displayed passages. Review the original before relying on a suggestion. A copied or exported file can include your notes, annotations and references.</p>
+  <p>Voice requests and Shortcuts also depend on the Apple services and settings you use. You can review the intended changes in Card Catalog. Card Catalog does not send a reminder to a borrower for you.</p>
+
+  <h2>Optional AI connector and research</h2>
+  <p>The optional Mac connector reads a separate, dated catalog copy in a dedicated folder you choose. Basic catalog sharing includes supported factual titles, credits, identifiers and edition metadata. It excludes personal fields. Optional Personal library access adds saved reading/ownership flags, ratings, copies, condition, tags, list memberships, locations, acquisition details, paid/list prices and lending details, including recorded borrower names and email addresses. Keep Personal library access off if you lack permission to share borrower details with the service. Private notes and local cover previews require separate choices. Cover previews are prepared from artwork already on the Mac, not downloaded for this export.</p>
+  <p>The selected media scope controls the records in the copy, not just designated research targets. Updating the app or connector does not enable additional fields. Choices take effect when you deliberately prepare, export or refresh a copy. Optional refresh after saved edits is off by default and uses only the folder, scope and permissions approved by a successful export. Separate purpose-specific profiles refresh manually and do not automatically retarget a connected AI client.</p>
+  <p>You separately install the single local connector and allow access in a compatible AI client. The connector can read its chosen copy but cannot edit the live library or expand sharing. Local execution does not, by itself, mean that AI processing stays on your device. ChatGPT, Claude or another chosen service may process returned details off device under its own account settings and terms. This local route uses no studio-operated server or tunnel. Client availability, setup, account requirements and possible provider charges vary.</p>
+  <p>For Metadata Research, the connector supplies factual details for the chosen task. That request excludes private collection fields, note text and image files. Your other sharing choices can still allow the client to request more information in a separate query. Choose exact records, requested fields and missing-only or optional correction mode. The compatible AI host supplies web research and delivers sourced proposal files beside the selected copy. Staging does not refresh sharing, download covers or edit the library. In Card Catalog on Mac, compare values, verify the exact edition and source links, then approve that entry individually. Populated-field corrections start unchecked. Revision checks protect stale, locked or deliberately cleared values. Saved sources remain with approved fields. Opening a source contacts that website. A proposed cover downloads directly from its image host only after an explicit preview request. Preview and a supplied rights basis are required before selected artwork can be saved. The app retains that basis but does not independently certify a license. Imported series/adaptation citations are supplied evidence, not a claim that Card Catalog independently verified their websites.</p>
+  <p>Copies, proposals and deliberately retained recovery evidence stay where they were saved. Refresh replaces an app-owned copy and changes its snapshot identifier. Profile revocation replaces that managed copy with an empty Basic copy and invalidates prior pinned reads. It cannot recall prior AI answers, caches, moved copies or recovery evidence. Remove the AI client’s access separately to stop its connection. Keep backup and recovery copies under your control.</p>
+
+  <h2>External links</h2>
+  <p>When you open an external link, its destination receives the information needed to open the page along with ordinary browser or network information. Optional Buy on Amazon links include a product identifier or search terms and a public Associate tag. Amazon handles activity on its site under its <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ">Privacy Notice</a>. As an Amazon Associate I earn from qualifying purchases.</p>
+
+  <h2>App Store purchases</h2>
+  <p>Apple processes purchases and payments. Card Catalog uses StoreKit to verify whether Lifetime Unlock is available for your copy of the app. The app does not receive your payment card information.</p>
+
+  <h2>Support email</h2>
+  <p>Martin Creative Studios, LLC handles support. When you email support, the LLC receives your email address, message, and any attachments you choose to send. Only authorized support personnel can access these messages. The LLC uses them only to resolve support requests and keep business records. It keeps them for as long as needed for those purposes. You can ask about access to or deletion of your support correspondence at the address below. Send only the details needed to explain the issue.</p>
+
+  <h2>Backups, exports, and deletion</h2>
+  <p>Keep the JSON catalog backup, Companion Backup and exported project notes in places you control. A catalog backup and a plans file serve different purposes. A file can contain personal details even if optional AI sharing is off. A plan change or removal can sync, and the library can retain decision or removal history to reconcile devices.</p>
+  <p>You decide where to save or share a backup, export, or printout. Those copies can contain catalog details or artwork and stay where you put them. You can delete items in the app. If iCloud sync is active, those changes can reach your other devices. Removing the app from one device is not a way to delete every synced or exported copy.</p>
+
+  <h2>Website hosting</h2>
+  <p>GitHub Pages hosts this website. GitHub logs visitors’ IP addresses for security. The site adds no advertising or analytics scripts. See <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages#data-collection">GitHub’s hosting data-collection notice</a>.</p>
+
+  <h2>Children’s privacy</h2>
+  <p>Card Catalog is not directed at children under 13. We do not knowingly collect personal information from children.</p>
+
+  <h2>Changes and contact</h2>
+  <p>We post policy changes and the revision date on this page. For a privacy question or request, contact <a href="mailto:support@martinorganization.com">support@martinorganization.com</a>.</p>
+</div>
+</main>
 <footer class="site-footer"><div class="wrap"><div class="footer-top"><div><a class="footer-brand" href="index.html" aria-label="Martin Creative Studios home"><img src="assets/mcs-logo.png" width="3500" height="908" alt="Martin Creative Studios" loading="lazy"></a></div><div class="footer-links"><a href="card-catalog/support.html">Card Catalog support</a><a href="card-catalog/privacy.html">App privacy</a><a href="index.html#contact">Contact</a></div></div><p class="copyright">© 2026 Martin Creative Studios. All rights reserved.</p></div></footer>
 </body></html>
